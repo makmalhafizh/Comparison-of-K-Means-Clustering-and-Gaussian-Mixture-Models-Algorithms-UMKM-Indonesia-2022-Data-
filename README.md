@@ -207,14 +207,25 @@ plt.show()
 ### 📚 References
 
 > [1] Rizky Rahmattullah, Indwiarti, Aniq Atiqi Rohmawati. Clustering Harga Rumah: Perbandingan Model K-Means dan Gaussian Mixture Model. Universitas Telkom. e-Proceeding of Engineering: Vol.10, No.3, June 2023. Page 3441. ISSN: 2355-9365.
+
 > [2] Yuwono, Muhammad J. (2015). Penghitungan Kepadatan Kendaraan Di Jalan Tol Menggunakan Metode Gaussian Mixture Model dan Kalman Filter. Telkom University.
+
 > [3] L. Handayani. (2012). Identifikasi Area Kanker Ovarium pada Citra CT Scan Abdomen Menggunakan Metode Expectation Maximization. UINSUSKA.
+
 >[4] Patel, Eva., & Kushwaha, Dharmender S. (2020). Clustering Cloud Workloads: K-Means vs Gaussian Mixture Model. Elsevier. doi: 10.1016/j.procs.2020.04.017
+
 >[5] Mirzal, Andri. (2020). Statistical Analysis of Microarray Data Clustering using NMF, Spectral Clustering, K-Means, and GMM. IEEE/ACM Transactions on Computational Biology and Bioinformatics. doi: 10.1109/TCBB.2020.3025486
+
 >[6] Nanjundan, S., Sankaran, S., Arjun, C.R., & Paavai Anand, G. (2019). Identifying the number of clusters for K-Means: A hypersphere density-based approach. SRM Institute of Science and Technology.
+
 >[7] Saputra, D.M., Saputra, D., & Oswari, L.D. (2020). Effect of Distance Metrics in Determining K-Value in K-Means Clustering Using Elbow and Silhouette Method. Atlantis Press SARL. doi: 10.2991/aisr.k.200424.051
+
 > [8] Syakur, M.A., Khotimah, B.K., Rochman, E.M.S., & Satoto, B.D. (2018). Integration K-Means Clustering Method and Elbow Method for Identification of the Best Customer Profile Cluster. IOP Conference Series: Materials Science and Engineering, Volume 336, Issue 1.
+
 > [9] Umargono, E., Suseno, J.E., & Gunawan, V.G.S.K. (2020). K-Means Clustering Optimization using the Elbow Method and Early Centroid Determination Based on Mean and Median. Proceedings of the International Conferences on Information System and Technology (CONRIST 2019), pp. 234–240. SCITEPRESS–Science and Technology Publications. doi: 10.5220/0009908402340240
+
 > [10] Dewi, D.A.I.C., & Pramita, D.A.K. (2019). Analisis Perbandingan Metode Elbow dan Silhouette pada Algoritma Clustering K-Medoids dalam Pengelompokan Produksi Kerajinan Bali. Jurnal Matrix, Vol. 9, No. 3, November 2019. doi: 10.31940/matrix.v9i3
+
 > [11] Wirawan, M.F.F., Fahmi, Y.K., & Suprapto, Y.K. (2017). Segmentation and distribution of watershed using K-Modes clustering algorithm and Davies Bouldin Index based on geographic information system (GIS). Proceedings of the 2016 International Seminar on Application of Technology for Information and Communication (ISEMANTIC 2016).
+
 > [12] Aulia Mutiara Hatia Putri. Source: Ministry of Cooperatives, Small and Medium Enterprises via CNBC Indonesia Research, 2022.
